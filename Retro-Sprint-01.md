@@ -16,4 +16,7 @@ Data: 18/01/2021
 - Trazer a documentação sobre o parecer da entrevista
 - 
 
-#### Tarefas Mentorando
+#### temas para discursão 
+- tempo de tirar férias da fácil
+- curso de 200 reais da Dti 
+
